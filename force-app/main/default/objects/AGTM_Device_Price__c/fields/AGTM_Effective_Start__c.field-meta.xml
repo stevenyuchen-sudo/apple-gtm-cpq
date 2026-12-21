@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AGTM_Effective_Start__c</fullName>
+    <description
+  >First day this price applies. Blank in Phase 1; Phase 2 step 8 adds effective-dated rows matched against the quote start date.</description>
+    <label>Effective Start</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

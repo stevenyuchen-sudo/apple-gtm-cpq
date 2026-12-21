@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AGTM_Product__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description
+  >Base product this price applies to. The price rules match it to the quote line's SBQQ__Product__c.</description>
+    <label>Product</label>
+    <referenceTo>Product2</referenceTo>
+    <relationshipLabel>AGTM Device Prices</relationshipLabel>
+    <relationshipName>AGTM_Device_Prices</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

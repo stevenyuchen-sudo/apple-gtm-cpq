@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AGTM_Effective_End__c</fullName>
+    <description
+  >Last day this price applies. Ranges for the same configuration must never overlap, or the lookup returns two rows and calculation fails.</description>
+    <label>Effective End</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AGTM_Storage__c</fullName>
+    <description
+  >Device attribute for this line, set in the line drawer or copied from the product option. The variant price rules match it against AGTM_Device_Price__c.</description>
+    <label>Storage</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>AGTM_Storage</valueSetName>
+    </valueSet>
+</CustomField>

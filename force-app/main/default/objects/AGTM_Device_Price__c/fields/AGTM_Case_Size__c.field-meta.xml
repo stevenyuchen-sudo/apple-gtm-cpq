@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AGTM_Case_Size__c</fullName>
+    <description
+  >Case Size this row prices. Leave blank when the product's price rule doesn't match on case size.</description>
+    <label>Case Size</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>AGTM_Case_Size</valueSetName>
+    </valueSet>
+</CustomField>

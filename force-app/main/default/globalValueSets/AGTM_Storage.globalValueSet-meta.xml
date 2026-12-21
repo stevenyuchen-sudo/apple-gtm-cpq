@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>256GB</fullName>
+        <default>false</default>
+        <label>256GB</label>
+    </customValue>
+    <customValue>
+        <fullName>512GB</fullName>
+        <default>false</default>
+        <label>512GB</label>
+    </customValue>
+    <customValue>
+        <fullName>1TB</fullName>
+        <default>false</default>
+        <label>1TB</label>
+    </customValue>
+    <customValue>
+        <fullName>2TB</fullName>
+        <default>false</default>
+        <label>2TB</label>
+    </customValue>
+    <masterLabel>Storage</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
     <description
-  >Catalog and data maintenance for the CPQ Admin persona: edit the external IDs used to load records from data/catalog/ and data/demo/.</description>
+  >Catalog and data maintenance for the CPQ Admin persona: full access to the AGTM Device Price table, and edit on the external IDs used to load records from data/catalog/ and data/demo/.</description>
     <fieldPermissions>
         <editable>true</editable>
         <field>Account.AGTM_External_Id__c</field>
@@ -10,6 +10,61 @@
     <fieldPermissions>
         <editable>true</editable>
         <field>Account.Demo_Scenario__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>AGTM_Device_Price__c.AGTM_Case_Size__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>AGTM_Device_Price__c.AGTM_Chip__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>AGTM_Device_Price__c.AGTM_Connectivity__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>AGTM_Device_Price__c.AGTM_Effective_End__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>AGTM_Device_Price__c.AGTM_Effective_Start__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>AGTM_Device_Price__c.AGTM_External_Id__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>AGTM_Device_Price__c.AGTM_Material__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>AGTM_Device_Price__c.AGTM_Memory__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>AGTM_Device_Price__c.AGTM_Price__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>AGTM_Device_Price__c.AGTM_Product__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>AGTM_Device_Price__c.AGTM_Storage__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
@@ -59,6 +114,15 @@
     </fieldPermissions>
     <hasActivationRequired>false</hasActivationRequired>
     <label>AGTM Catalog Admin</label>
+    <objectPermissions>
+        <allowCreate>true</allowCreate>
+        <allowDelete>true</allowDelete>
+        <allowEdit>true</allowEdit>
+        <allowRead>true</allowRead>
+        <modifyAllRecords>true</modifyAllRecords>
+        <object>AGTM_Device_Price__c</object>
+        <viewAllRecords>true</viewAllRecords>
+    </objectPermissions>
     <objectPermissions>
         <allowCreate>false</allowCreate>
         <allowDelete>false</allowDelete>

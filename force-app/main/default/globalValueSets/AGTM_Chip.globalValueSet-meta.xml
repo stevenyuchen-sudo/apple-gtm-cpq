@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>M5</fullName>
+        <default>false</default>
+        <label>M5</label>
+    </customValue>
+    <customValue>
+        <fullName>M5 Pro</fullName>
+        <default>false</default>
+        <label>M5 Pro</label>
+    </customValue>
+    <customValue>
+        <fullName>M5 Max</fullName>
+        <default>false</default>
+        <label>M5 Max</label>
+    </customValue>
+    <masterLabel>Chip</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>
