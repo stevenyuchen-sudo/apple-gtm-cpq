@@ -69,7 +69,9 @@ sf project retrieve start --metadata "CustomObject:AGTM_Device_Price__c"
 sf project retrieve start --manifest manifest/package.xml   # code only: Apex, LWC, Aura, pages, static resources
 
 # Data
-node scripts/load-catalog.mjs   # products and prices from data/catalog/
+node scripts/load-catalog.mjs   # products, standard prices and device price rows from data/catalog/
+node scripts/load-rules.mjs     # CPQ price rules, conditions, lookup queries, actions from data/rules/
+node scripts/export-rules.mjs   # org -> data/rules/ (rules and children need AGTM_External_Id__c set)
 node scripts/load-demo.mjs      # demo accounts, contacts, opportunities, quote from data/demo/
 
 # Apex tests

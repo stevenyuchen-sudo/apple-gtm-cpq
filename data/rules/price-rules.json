@@ -1,0 +1,50 @@
+{
+  "allOrNone": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "SBQQ__PriceRule__c"
+      },
+      "AGTM_External_Id__c": "PR-IPHONE-VARIANT",
+      "Name": "AGTM iPhone Variant Price",
+      "SBQQ__Active__c": true,
+      "SBQQ__EvaluationOrder__c": 10,
+      "SBQQ__EvaluationEvent__c": "Before Calculate",
+      "SBQQ__ConfiguratorEvaluationEvent__c": null,
+      "SBQQ__TargetObject__c": "Calculator",
+      "SBQQ__ConditionsMet__c": "All",
+      "SBQQ__AdvancedCondition__c": null,
+      "SBQQ__LookupObject__c": "AGTM_Device_Price__c"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__PriceRule__c"
+      },
+      "AGTM_External_Id__c": "PR-WATCH-VARIANT",
+      "Name": "AGTM Watch Variant Price",
+      "SBQQ__Active__c": true,
+      "SBQQ__EvaluationOrder__c": 20,
+      "SBQQ__EvaluationEvent__c": "Before Calculate",
+      "SBQQ__ConfiguratorEvaluationEvent__c": null,
+      "SBQQ__TargetObject__c": "Calculator",
+      "SBQQ__ConditionsMet__c": "All",
+      "SBQQ__AdvancedCondition__c": null,
+      "SBQQ__LookupObject__c": "AGTM_Device_Price__c"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__PriceRule__c"
+      },
+      "AGTM_External_Id__c": "PR-MAC-VARIANT",
+      "Name": "AGTM Mac Variant Price",
+      "SBQQ__Active__c": true,
+      "SBQQ__EvaluationOrder__c": 30,
+      "SBQQ__EvaluationEvent__c": "Before Calculate",
+      "SBQQ__ConfiguratorEvaluationEvent__c": null,
+      "SBQQ__TargetObject__c": "Calculator",
+      "SBQQ__ConditionsMet__c": "All",
+      "SBQQ__AdvancedCondition__c": null,
+      "SBQQ__LookupObject__c": "AGTM_Device_Price__c"
+    }
+  ]
+}
