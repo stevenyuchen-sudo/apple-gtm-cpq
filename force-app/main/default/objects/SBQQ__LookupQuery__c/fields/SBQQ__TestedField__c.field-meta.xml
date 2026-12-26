@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SBQQ__TestedField__c</fullName>
+    <deprecated>false</deprecated>
+    <description
+  >Field on Quote, Quote Line or Product Option object that is evaluated by this query. Required if Match Type = Field Value.</description>
+    <inlineHelpText
+  >Field on Quote, Quote Line or Product Option object that is evaluated by this query. Required if Match Type = Field Value.</inlineHelpText>
+    <label>Tested Field</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Product Code</fullName>
+                <default>false</default>
+                <label>Product Code</label>
+            </value>
+            <value>
+                <fullName>SBQQ__ShippingCountry__c</fullName>
+                <default>false</default>
+                <label>SBQQ__ShippingCountry__c</label>
+            </value>
+            <value>
+                <fullName>AccountIndustry__c</fullName>
+                <default>false</default>
+                <label>AccountIndustry__c</label>
+            </value>
+            <value>
+                <fullName>AccountSLA__c</fullName>
+                <default>false</default>
+                <label>AccountSLA__c</label>
+            </value>
+            <value>
+                <fullName>SBQQ__Product__c</fullName>
+                <default>false</default>
+                <label>SBQQ__Product__c</label>
+            </value>
+            <value>
+                <fullName>AGTM_Storage__c</fullName>
+                <default>false</default>
+                <label>AGTM_Storage__c</label>
+            </value>
+            <value>
+                <fullName>AGTM_Case_Size__c</fullName>
+                <default>false</default>
+                <label>AGTM_Case_Size__c</label>
+            </value>
+            <value>
+                <fullName>AGTM_Material__c</fullName>
+                <default>false</default>
+                <label>AGTM_Material__c</label>
+            </value>
+            <value>
+                <fullName>AGTM_Connectivity__c</fullName>
+                <default>false</default>
+                <label>AGTM_Connectivity__c</label>
+            </value>
+            <value>
+                <fullName>AGTM_Chip__c</fullName>
+                <default>false</default>
+                <label>AGTM_Chip__c</label>
+            </value>
+            <value>
+                <fullName>AGTM_Memory__c</fullName>
+                <default>false</default>
+                <label>AGTM_Memory__c</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

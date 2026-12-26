@@ -1,0 +1,56 @@
+{
+  "allOrNone": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "SBQQ__PriceCondition__c"
+      },
+      "AGTM_External_Id__c": "PR-IPHONE-VARIANT-COND-FAMILY",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PR-IPHONE-VARIANT"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__Object__c": "Quote Line",
+      "SBQQ__Field__c": "SBQQ__ProductFamily__c",
+      "SBQQ__TestedFormula__c": null,
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__Value__c": "iPhone",
+      "SBQQ__FilterFormula__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__PriceCondition__c"
+      },
+      "AGTM_External_Id__c": "PR-MAC-VARIANT-COND-FAMILY",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PR-MAC-VARIANT"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__Object__c": "Quote Line",
+      "SBQQ__Field__c": "SBQQ__ProductFamily__c",
+      "SBQQ__TestedFormula__c": null,
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__Value__c": "Mac",
+      "SBQQ__FilterFormula__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__PriceCondition__c"
+      },
+      "AGTM_External_Id__c": "PR-WATCH-VARIANT-COND-FAMILY",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PR-WATCH-VARIANT"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__Object__c": "Quote Line",
+      "SBQQ__Field__c": "SBQQ__ProductFamily__c",
+      "SBQQ__TestedFormula__c": null,
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__Value__c": "Apple Watch",
+      "SBQQ__FilterFormula__c": null
+    }
+  ]
+}

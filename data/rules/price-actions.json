@@ -1,0 +1,53 @@
+{
+  "allOrNone": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "SBQQ__PriceAction__c"
+      },
+      "AGTM_External_Id__c": "PR-IPHONE-VARIANT-ACT-LIST-PRICE",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PR-IPHONE-VARIANT"
+      },
+      "SBQQ__Order__c": 10,
+      "SBQQ__TargetObject__c": "Quote Line",
+      "SBQQ__Field__c": "SBQQ__ListPrice__c",
+      "SBQQ__Value__c": null,
+      "SBQQ__ValueField__c": null,
+      "SBQQ__SourceLookupField__c": "AGTM_Price__c",
+      "SBQQ__Formula__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__PriceAction__c"
+      },
+      "AGTM_External_Id__c": "PR-MAC-VARIANT-ACT-LIST-PRICE",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PR-MAC-VARIANT"
+      },
+      "SBQQ__Order__c": 10,
+      "SBQQ__TargetObject__c": "Quote Line",
+      "SBQQ__Field__c": "SBQQ__ListPrice__c",
+      "SBQQ__Value__c": null,
+      "SBQQ__ValueField__c": null,
+      "SBQQ__SourceLookupField__c": "AGTM_Price__c",
+      "SBQQ__Formula__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__PriceAction__c"
+      },
+      "AGTM_External_Id__c": "PR-WATCH-VARIANT-ACT-LIST-PRICE",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PR-WATCH-VARIANT"
+      },
+      "SBQQ__Order__c": 10,
+      "SBQQ__TargetObject__c": "Quote Line",
+      "SBQQ__Field__c": "SBQQ__ListPrice__c",
+      "SBQQ__Value__c": null,
+      "SBQQ__ValueField__c": null,
+      "SBQQ__SourceLookupField__c": "AGTM_Price__c",
+      "SBQQ__Formula__c": null
+    }
+  ]
+}

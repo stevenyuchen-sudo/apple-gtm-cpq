@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Black</fullName>
+        <default>false</default>
+        <label>Black</label>
+    </customValue>
+    <customValue>
+        <fullName>Silver</fullName>
+        <default>false</default>
+        <label>Silver</label>
+    </customValue>
+    <customValue>
+        <fullName>Burgundy</fullName>
+        <default>false</default>
+        <label>Burgundy</label>
+    </customValue>
+    <customValue>
+        <fullName>Glacier</fullName>
+        <default>false</default>
+        <label>Glacier</label>
+    </customValue>
+    <customValue>
+        <fullName>Natural</fullName>
+        <default>false</default>
+        <label>Natural</label>
+    </customValue>
+    <customValue>
+        <fullName>Space Black</fullName>
+        <default>false</default>
+        <label>Space Black</label>
+    </customValue>
+    <customValue>
+        <fullName>Midnight</fullName>
+        <default>false</default>
+        <label>Midnight</label>
+    </customValue>
+    <customValue>
+        <fullName>Starlight</fullName>
+        <default>false</default>
+        <label>Starlight</label>
+    </customValue>
+    <customValue>
+        <fullName>Sky Blue</fullName>
+        <default>false</default>
+        <label>Sky Blue</label>
+    </customValue>
+    <masterLabel>Color</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

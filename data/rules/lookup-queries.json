@@ -1,0 +1,155 @@
+{
+  "allOrNone": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "SBQQ__LookupQuery__c"
+      },
+      "AGTM_External_Id__c": "PR-IPHONE-VARIANT-LQ-PRODUCT",
+      "SBQQ__PriceRule2__r": {
+        "AGTM_External_Id__c": "PR-IPHONE-VARIANT"
+      },
+      "SBQQ__MatchType__c": "Field Value",
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "SBQQ__Product__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__LookupField__c": "AGTM_Product__c",
+      "SBQQ__TestedValue__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__LookupQuery__c"
+      },
+      "AGTM_External_Id__c": "PR-IPHONE-VARIANT-LQ-STORAGE",
+      "SBQQ__PriceRule2__r": {
+        "AGTM_External_Id__c": "PR-IPHONE-VARIANT"
+      },
+      "SBQQ__MatchType__c": "Field Value",
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Storage__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__LookupField__c": "AGTM_Storage__c",
+      "SBQQ__TestedValue__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__LookupQuery__c"
+      },
+      "AGTM_External_Id__c": "PR-MAC-VARIANT-LQ-CHIP",
+      "SBQQ__PriceRule2__r": {
+        "AGTM_External_Id__c": "PR-MAC-VARIANT"
+      },
+      "SBQQ__MatchType__c": "Field Value",
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Chip__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__LookupField__c": "AGTM_Chip__c",
+      "SBQQ__TestedValue__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__LookupQuery__c"
+      },
+      "AGTM_External_Id__c": "PR-MAC-VARIANT-LQ-MEMORY",
+      "SBQQ__PriceRule2__r": {
+        "AGTM_External_Id__c": "PR-MAC-VARIANT"
+      },
+      "SBQQ__MatchType__c": "Field Value",
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Memory__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__LookupField__c": "AGTM_Memory__c",
+      "SBQQ__TestedValue__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__LookupQuery__c"
+      },
+      "AGTM_External_Id__c": "PR-MAC-VARIANT-LQ-PRODUCT",
+      "SBQQ__PriceRule2__r": {
+        "AGTM_External_Id__c": "PR-MAC-VARIANT"
+      },
+      "SBQQ__MatchType__c": "Field Value",
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "SBQQ__Product__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__LookupField__c": "AGTM_Product__c",
+      "SBQQ__TestedValue__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__LookupQuery__c"
+      },
+      "AGTM_External_Id__c": "PR-MAC-VARIANT-LQ-STORAGE",
+      "SBQQ__PriceRule2__r": {
+        "AGTM_External_Id__c": "PR-MAC-VARIANT"
+      },
+      "SBQQ__MatchType__c": "Field Value",
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Storage__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__LookupField__c": "AGTM_Storage__c",
+      "SBQQ__TestedValue__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__LookupQuery__c"
+      },
+      "AGTM_External_Id__c": "PR-WATCH-VARIANT-LQ-CASE-SIZE",
+      "SBQQ__PriceRule2__r": {
+        "AGTM_External_Id__c": "PR-WATCH-VARIANT"
+      },
+      "SBQQ__MatchType__c": "Field Value",
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Case_Size__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__LookupField__c": "AGTM_Case_Size__c",
+      "SBQQ__TestedValue__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__LookupQuery__c"
+      },
+      "AGTM_External_Id__c": "PR-WATCH-VARIANT-LQ-CONNECTIVITY",
+      "SBQQ__PriceRule2__r": {
+        "AGTM_External_Id__c": "PR-WATCH-VARIANT"
+      },
+      "SBQQ__MatchType__c": "Field Value",
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Connectivity__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__LookupField__c": "AGTM_Connectivity__c",
+      "SBQQ__TestedValue__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__LookupQuery__c"
+      },
+      "AGTM_External_Id__c": "PR-WATCH-VARIANT-LQ-MATERIAL",
+      "SBQQ__PriceRule2__r": {
+        "AGTM_External_Id__c": "PR-WATCH-VARIANT"
+      },
+      "SBQQ__MatchType__c": "Field Value",
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Material__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__LookupField__c": "AGTM_Material__c",
+      "SBQQ__TestedValue__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__LookupQuery__c"
+      },
+      "AGTM_External_Id__c": "PR-WATCH-VARIANT-LQ-PRODUCT",
+      "SBQQ__PriceRule2__r": {
+        "AGTM_External_Id__c": "PR-WATCH-VARIANT"
+      },
+      "SBQQ__MatchType__c": "Field Value",
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "SBQQ__Product__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__LookupField__c": "AGTM_Product__c",
+      "SBQQ__TestedValue__c": null
+    }
+  ]
+}

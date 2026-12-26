@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AGTM_Material__c</fullName>
+    <description
+  >Material this row prices. Leave blank when the product's price rule doesn't match on material.</description>
+    <label>Material</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>AGTM_Material</valueSetName>
+    </valueSet>
+</CustomField>

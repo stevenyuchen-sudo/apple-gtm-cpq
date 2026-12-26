@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AGTM_Storage__c</fullName>
+    <description
+  >Storage this row prices. Leave blank when the product's price rule doesn't match on storage.</description>
+    <label>Storage</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>AGTM_Storage</valueSetName>
+    </valueSet>
+</CustomField>

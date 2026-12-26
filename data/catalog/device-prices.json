@@ -1,0 +1,485 @@
+{
+  "allOrNone": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-IPH18P-256",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "IPH18P"
+      },
+      "AGTM_Storage__c": "256GB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 1199
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-IPH18P-512",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "IPH18P"
+      },
+      "AGTM_Storage__c": "512GB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 1399
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-IPH18P-1TB",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "IPH18P"
+      },
+      "AGTM_Storage__c": "1TB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 1799
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-IPH18P-2TB",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "IPH18P"
+      },
+      "AGTM_Storage__c": "2TB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 2399
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-IPH18PM-256",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "IPH18PM"
+      },
+      "AGTM_Storage__c": "256GB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 1299
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-IPH18PM-512",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "IPH18PM"
+      },
+      "AGTM_Storage__c": "512GB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 1499
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-IPH18PM-1TB",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "IPH18PM"
+      },
+      "AGTM_Storage__c": "1TB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 1899
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-IPH18PM-2TB",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "IPH18PM"
+      },
+      "AGTM_Storage__c": "2TB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 2499
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-IPH17-256",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "IPH17"
+      },
+      "AGTM_Storage__c": "256GB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 799
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-IPH17-512",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "IPH17"
+      },
+      "AGTM_Storage__c": "512GB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 999
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-AW12-42-AL-GPS",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "AW12"
+      },
+      "AGTM_Storage__c": null,
+      "AGTM_Case_Size__c": "42mm",
+      "AGTM_Material__c": "Aluminum",
+      "AGTM_Connectivity__c": "GPS",
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 399
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-AW12-46-AL-GPS",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "AW12"
+      },
+      "AGTM_Storage__c": null,
+      "AGTM_Case_Size__c": "46mm",
+      "AGTM_Material__c": "Aluminum",
+      "AGTM_Connectivity__c": "GPS",
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 449
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-AW12-42-AL-CELL",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "AW12"
+      },
+      "AGTM_Storage__c": null,
+      "AGTM_Case_Size__c": "42mm",
+      "AGTM_Material__c": "Aluminum",
+      "AGTM_Connectivity__c": "GPS + Cellular",
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 499
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-AW12-46-AL-CELL",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "AW12"
+      },
+      "AGTM_Storage__c": null,
+      "AGTM_Case_Size__c": "46mm",
+      "AGTM_Material__c": "Aluminum",
+      "AGTM_Connectivity__c": "GPS + Cellular",
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 549
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-AW12-42-TI-CELL",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "AW12"
+      },
+      "AGTM_Storage__c": null,
+      "AGTM_Case_Size__c": "42mm",
+      "AGTM_Material__c": "Titanium",
+      "AGTM_Connectivity__c": "GPS + Cellular",
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 699
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-AW12-46-TI-CELL",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "AW12"
+      },
+      "AGTM_Storage__c": null,
+      "AGTM_Case_Size__c": "46mm",
+      "AGTM_Material__c": "Titanium",
+      "AGTM_Connectivity__c": "GPS + Cellular",
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 749
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-AW12-42-CE-CELL",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "AW12"
+      },
+      "AGTM_Storage__c": null,
+      "AGTM_Case_Size__c": "42mm",
+      "AGTM_Material__c": "Ceramic",
+      "AGTM_Connectivity__c": "GPS + Cellular",
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 899
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-AW12-46-CE-CELL",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "AW12"
+      },
+      "AGTM_Storage__c": null,
+      "AGTM_Case_Size__c": "46mm",
+      "AGTM_Material__c": "Ceramic",
+      "AGTM_Connectivity__c": "GPS + Cellular",
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 949
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-AWU4-49-TI-CELL",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "AWU4"
+      },
+      "AGTM_Storage__c": null,
+      "AGTM_Case_Size__c": "49mm",
+      "AGTM_Material__c": "Titanium",
+      "AGTM_Connectivity__c": "GPS + Cellular",
+      "AGTM_Chip__c": null,
+      "AGTM_Memory__c": null,
+      "AGTM_Price__c": 799
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-MBA13-M5-16-512",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "MBA13"
+      },
+      "AGTM_Storage__c": "512GB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": "M5",
+      "AGTM_Memory__c": "16GB",
+      "AGTM_Price__c": 1099
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-MBA13-M5-16-1TB",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "MBA13"
+      },
+      "AGTM_Storage__c": "1TB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": "M5",
+      "AGTM_Memory__c": "16GB",
+      "AGTM_Price__c": 1299
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-MBA13-M5-24-1TB",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "MBA13"
+      },
+      "AGTM_Storage__c": "1TB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": "M5",
+      "AGTM_Memory__c": "24GB",
+      "AGTM_Price__c": 1499
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-MBA15-M5-16-512",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "MBA15"
+      },
+      "AGTM_Storage__c": "512GB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": "M5",
+      "AGTM_Memory__c": "16GB",
+      "AGTM_Price__c": 1299
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-MBA15-M5-16-1TB",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "MBA15"
+      },
+      "AGTM_Storage__c": "1TB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": "M5",
+      "AGTM_Memory__c": "16GB",
+      "AGTM_Price__c": 1499
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-MBA15-M5-24-1TB",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "MBA15"
+      },
+      "AGTM_Storage__c": "1TB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": "M5",
+      "AGTM_Memory__c": "24GB",
+      "AGTM_Price__c": 1699
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-MBP14-M5-16-1TB",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "MBP14-M5"
+      },
+      "AGTM_Storage__c": "1TB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": "M5",
+      "AGTM_Memory__c": "16GB",
+      "AGTM_Price__c": 1699
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-MBP14-M5PRO-24-1TB",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "MBP14-M5PRO"
+      },
+      "AGTM_Storage__c": "1TB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": "M5 Pro",
+      "AGTM_Memory__c": "24GB",
+      "AGTM_Price__c": 2199
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-MBP14-M5MAX-36-2TB",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "MBP14-M5MAX"
+      },
+      "AGTM_Storage__c": "2TB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": "M5 Max",
+      "AGTM_Memory__c": "36GB",
+      "AGTM_Price__c": 3599
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-MBP16-M5PRO-24-1TB",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "MBP16-M5PRO"
+      },
+      "AGTM_Storage__c": "1TB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": "M5 Pro",
+      "AGTM_Memory__c": "24GB",
+      "AGTM_Price__c": 2699
+    },
+    {
+      "attributes": {
+        "type": "AGTM_Device_Price__c"
+      },
+      "AGTM_External_Id__c": "DP-MBP16-M5MAX-36-2TB",
+      "AGTM_Product__r": {
+        "AGTM_External_Id__c": "MBP16-M5MAX"
+      },
+      "AGTM_Storage__c": "2TB",
+      "AGTM_Case_Size__c": null,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Chip__c": "M5 Max",
+      "AGTM_Memory__c": "36GB",
+      "AGTM_Price__c": 3899
+    }
+  ]
+}
