@@ -1,0 +1,44 @@
+{
+  "allOrNone": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "SBQQ__ProductFeature__c"
+      },
+      "AGTM_External_Id__c": "BND-STD-FEAT-PHONE",
+      "SBQQ__ConfiguredSKU__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "Name": "Phone",
+      "SBQQ__Number__c": 10,
+      "SBQQ__MinOptionCount__c": 1,
+      "SBQQ__MaxOptionCount__c": 1
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductFeature__c"
+      },
+      "AGTM_External_Id__c": "BND-STD-FEAT-WATCH",
+      "SBQQ__ConfiguredSKU__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "Name": "Watch",
+      "SBQQ__Number__c": 20,
+      "SBQQ__MinOptionCount__c": 1,
+      "SBQQ__MaxOptionCount__c": 1
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductFeature__c"
+      },
+      "AGTM_External_Id__c": "BND-STD-FEAT-PROTECTION",
+      "SBQQ__ConfiguredSKU__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "Name": "Protection",
+      "SBQQ__Number__c": 30,
+      "SBQQ__MinOptionCount__c": 1,
+      "SBQQ__MaxOptionCount__c": 1
+    }
+  ]
+}
