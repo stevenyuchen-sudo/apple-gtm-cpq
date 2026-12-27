@@ -1,0 +1,105 @@
+{
+  "allOrNone": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "SBQQ__ConfigurationAttribute__c"
+      },
+      "AGTM_External_Id__c": "BND-STD-ATTR-STORAGE",
+      "SBQQ__Product__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "SBQQ__Feature__r": {
+        "AGTM_External_Id__c": "BND-STD-FEAT-PHONE"
+      },
+      "Name": "Storage",
+      "SBQQ__TargetField__c": "AGTM_Storage__c",
+      "SBQQ__ShownValues__c": null,
+      "SBQQ__ApplyToProductOptions__c": true,
+      "SBQQ__Required__c": true,
+      "SBQQ__Position__c": "Top",
+      "SBQQ__ColumnOrder__c": "1",
+      "SBQQ__DisplayOrder__c": 10
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ConfigurationAttribute__c"
+      },
+      "AGTM_External_Id__c": "BND-STD-ATTR-COLOR",
+      "SBQQ__Product__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "SBQQ__Feature__r": {
+        "AGTM_External_Id__c": "BND-STD-FEAT-PHONE"
+      },
+      "Name": "Color",
+      "SBQQ__TargetField__c": "AGTM_Color__c",
+      "SBQQ__ShownValues__c": "Burgundy\nGlacier\nSilver\nBlack",
+      "SBQQ__ApplyToProductOptions__c": true,
+      "SBQQ__Required__c": true,
+      "SBQQ__Position__c": "Top",
+      "SBQQ__ColumnOrder__c": "2",
+      "SBQQ__DisplayOrder__c": 20
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ConfigurationAttribute__c"
+      },
+      "AGTM_External_Id__c": "BND-STD-ATTR-CASE-SIZE",
+      "SBQQ__Product__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "SBQQ__Feature__r": {
+        "AGTM_External_Id__c": "BND-STD-FEAT-WATCH"
+      },
+      "Name": "Watch Case Size",
+      "SBQQ__TargetField__c": "AGTM_Case_Size__c",
+      "SBQQ__ShownValues__c": "42mm\n46mm",
+      "SBQQ__ApplyToProductOptions__c": true,
+      "SBQQ__Required__c": true,
+      "SBQQ__Position__c": "Top",
+      "SBQQ__ColumnOrder__c": "1",
+      "SBQQ__DisplayOrder__c": 10
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ConfigurationAttribute__c"
+      },
+      "AGTM_External_Id__c": "BND-STD-ATTR-CONNECTIVITY",
+      "SBQQ__Product__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "SBQQ__Feature__r": {
+        "AGTM_External_Id__c": "BND-STD-FEAT-WATCH"
+      },
+      "Name": "Connectivity",
+      "SBQQ__TargetField__c": "AGTM_Connectivity__c",
+      "SBQQ__ShownValues__c": "GPS\nGPS + Cellular",
+      "SBQQ__ApplyToProductOptions__c": true,
+      "SBQQ__Required__c": true,
+      "SBQQ__Position__c": "Top",
+      "SBQQ__ColumnOrder__c": "2",
+      "SBQQ__DisplayOrder__c": 20
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ConfigurationAttribute__c"
+      },
+      "AGTM_External_Id__c": "BND-STD-ATTR-WATCH-COLOR",
+      "SBQQ__Product__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "SBQQ__Feature__r": {
+        "AGTM_External_Id__c": "BND-STD-FEAT-WATCH"
+      },
+      "Name": "Watch Color",
+      "SBQQ__TargetField__c": "AGTM_Watch_Color__c",
+      "SBQQ__ShownValues__c": "Dark Bronze\nLight Gold\nBlack\nSpace Gray",
+      "SBQQ__ApplyToProductOptions__c": true,
+      "SBQQ__Required__c": true,
+      "SBQQ__Position__c": "Top",
+      "SBQQ__ColumnOrder__c": "3",
+      "SBQQ__DisplayOrder__c": 30
+    }
+  ]
+}

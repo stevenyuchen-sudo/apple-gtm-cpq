@@ -1,0 +1,77 @@
+{
+  "allOrNone": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "SBQQ__ProductOption__c"
+      },
+      "AGTM_External_Id__c": "BND-STD-OPT-IPH18P",
+      "SBQQ__ConfiguredSKU__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "SBQQ__Feature__r": {
+        "AGTM_External_Id__c": "BND-STD-FEAT-PHONE"
+      },
+      "SBQQ__OptionalSKU__r": {
+        "AGTM_External_Id__c": "IPH18P"
+      },
+      "SBQQ__Number__c": 10,
+      "SBQQ__Type__c": "Component",
+      "SBQQ__Quantity__c": 1,
+      "SBQQ__QuantityEditable__c": false,
+      "SBQQ__Required__c": true,
+      "SBQQ__Selected__c": true,
+      "SBQQ__Bundled__c": false,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductOption__c"
+      },
+      "AGTM_External_Id__c": "BND-STD-OPT-AW12",
+      "SBQQ__ConfiguredSKU__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "SBQQ__Feature__r": {
+        "AGTM_External_Id__c": "BND-STD-FEAT-WATCH"
+      },
+      "SBQQ__OptionalSKU__r": {
+        "AGTM_External_Id__c": "AW12"
+      },
+      "SBQQ__Number__c": 20,
+      "SBQQ__Type__c": "Component",
+      "SBQQ__Quantity__c": 1,
+      "SBQQ__QuantityEditable__c": false,
+      "SBQQ__Required__c": true,
+      "SBQQ__Selected__c": true,
+      "SBQQ__Bundled__c": false,
+      "AGTM_Material__c": "Aluminum",
+      "AGTM_Connectivity__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductOption__c"
+      },
+      "AGTM_External_Id__c": "BND-STD-OPT-SVC-APPLECARE",
+      "SBQQ__ConfiguredSKU__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "SBQQ__Feature__r": {
+        "AGTM_External_Id__c": "BND-STD-FEAT-PROTECTION"
+      },
+      "SBQQ__OptionalSKU__r": {
+        "AGTM_External_Id__c": "SVC-APPLECARE"
+      },
+      "SBQQ__Number__c": 30,
+      "SBQQ__Type__c": "Component",
+      "SBQQ__Quantity__c": 1,
+      "SBQQ__QuantityEditable__c": false,
+      "SBQQ__Required__c": true,
+      "SBQQ__Selected__c": true,
+      "SBQQ__Bundled__c": false,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AGTM_Watch_Color__c</fullName>
+    <description
+  >Apple Watch case color chosen for this option. Separate from Color so the iPhone's color never lands on the Watch. CPQ copies it to the quote line's field of the same API name.</description>
+    <label>Watch Color</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>AGTM_Watch_Color</valueSetName>
+    </valueSet>
+</CustomField>
