@@ -1,0 +1,31 @@
+{
+  "allOrNone": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "SBQQ__ConfigurationRule__c"
+      },
+      "AGTM_External_Id__c": "PDR-ADD-CELL-ACT-CR-BND-STD",
+      "SBQQ__ProductRule__r": {
+        "AGTM_External_Id__c": "PDR-ADD-CELL-ACT"
+      },
+      "SBQQ__Product__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "SBQQ__Active__c": true
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ConfigurationRule__c"
+      },
+      "AGTM_External_Id__c": "PDR-REMOVE-CELL-ACT-CR-BND-STD",
+      "SBQQ__ProductRule__r": {
+        "AGTM_External_Id__c": "PDR-REMOVE-CELL-ACT"
+      },
+      "SBQQ__Product__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "SBQQ__Active__c": true
+    }
+  ]
+}

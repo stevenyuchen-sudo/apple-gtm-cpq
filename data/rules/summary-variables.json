@@ -1,0 +1,47 @@
+{
+  "allOrNone": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "SBQQ__SummaryVariable__c"
+      },
+      "AGTM_External_Id__c": "SV-STD-BUNDLE-QTY",
+      "Name": "AGTM Standard Bundle Quantity",
+      "SBQQ__TargetObject__c": "Quote Line",
+      "SBQQ__AggregateFunction__c": "Sum",
+      "SBQQ__AggregateField__c": "Quantity",
+      "SBQQ__FilterField__c": "Product Code",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__FilterValue__c": "BND-STD",
+      "SBQQ__Scope__c": "Quote"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__SummaryVariable__c"
+      },
+      "AGTM_External_Id__c": "SV-CELL-ACT-QTY",
+      "Name": "AGTM Cellular Activation Quantity",
+      "SBQQ__TargetObject__c": "Quote Line",
+      "SBQQ__AggregateFunction__c": "Sum",
+      "SBQQ__AggregateField__c": "Quantity",
+      "SBQQ__FilterField__c": "Product Code",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__FilterValue__c": "SVC-CELL-ACT",
+      "SBQQ__Scope__c": "Quote"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__SummaryVariable__c"
+      },
+      "AGTM_External_Id__c": "SV-CELL-WATCH-QTY",
+      "Name": "AGTM Cellular Watch Quantity",
+      "SBQQ__TargetObject__c": "Quote Line",
+      "SBQQ__AggregateFunction__c": "Sum",
+      "SBQQ__AggregateField__c": "Quantity",
+      "SBQQ__FilterField__c": "AGTM_Cellular_Bundle_Watch__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__FilterValue__c": "YES",
+      "SBQQ__Scope__c": "Quote"
+    }
+  ]
+}

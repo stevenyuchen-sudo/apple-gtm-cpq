@@ -1,0 +1,131 @@
+{
+  "allOrNone": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "SBQQ__ProductRule__c"
+      },
+      "AGTM_External_Id__c": "PDR-ADD-CELL-ACT",
+      "Name": "AGTM Add Cellular Activation",
+      "SBQQ__Active__c": true,
+      "SBQQ__Type__c": "Selection",
+      "SBQQ__Scope__c": "Product",
+      "SBQQ__EvaluationEvent__c": "Always",
+      "SBQQ__EvaluationOrder__c": 10,
+      "SBQQ__ConditionsMet__c": "All",
+      "SBQQ__ErrorMessage__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductRule__c"
+      },
+      "AGTM_External_Id__c": "PDR-REMOVE-CELL-ACT",
+      "Name": "AGTM Remove Cellular Activation",
+      "SBQQ__Active__c": true,
+      "SBQQ__Type__c": "Selection",
+      "SBQQ__Scope__c": "Product",
+      "SBQQ__EvaluationEvent__c": "Always",
+      "SBQQ__EvaluationOrder__c": 20,
+      "SBQQ__ConditionsMet__c": "All",
+      "SBQQ__ErrorMessage__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductRule__c"
+      },
+      "AGTM_External_Id__c": "PDR-STD-BUNDLE-MIN-QTY",
+      "Name": "AGTM Standard Bundle Minimum Quantity",
+      "SBQQ__Active__c": true,
+      "SBQQ__Type__c": "Validation",
+      "SBQQ__Scope__c": "Quote",
+      "SBQQ__EvaluationEvent__c": "Save",
+      "SBQQ__EvaluationOrder__c": 30,
+      "SBQQ__ConditionsMet__c": "All",
+      "SBQQ__ErrorMessage__c": "Standard Bundles sell in quantities of 25 or more."
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductRule__c"
+      },
+      "AGTM_External_Id__c": "PDR-STD-BUNDLE-WATCH-MATERIAL",
+      "Name": "AGTM Standard Bundle Watch Material",
+      "SBQQ__Active__c": true,
+      "SBQQ__Type__c": "Validation",
+      "SBQQ__Scope__c": "Quote",
+      "SBQQ__EvaluationEvent__c": "Save",
+      "SBQQ__EvaluationOrder__c": 40,
+      "SBQQ__ConditionsMet__c": "All",
+      "SBQQ__ErrorMessage__c": "Standard Bundle watches are aluminum. Use the Executive Bundle for titanium."
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductRule__c"
+      },
+      "AGTM_External_Id__c": "PDR-GPS-WATCH-MATERIAL",
+      "Name": "AGTM GPS Watch Material",
+      "SBQQ__Active__c": true,
+      "SBQQ__Type__c": "Validation",
+      "SBQQ__Scope__c": "Quote",
+      "SBQQ__EvaluationEvent__c": "Save",
+      "SBQQ__EvaluationOrder__c": 50,
+      "SBQQ__ConditionsMet__c": "All",
+      "SBQQ__ErrorMessage__c": "GPS watches come only in aluminum. Choose Aluminum, or GPS + Cellular."
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductRule__c"
+      },
+      "AGTM_External_Id__c": "PDR-CELL-ACT-MATCH",
+      "Name": "AGTM Cellular Activation Match",
+      "SBQQ__Active__c": true,
+      "SBQQ__Type__c": "Validation",
+      "SBQQ__Scope__c": "Quote",
+      "SBQQ__EvaluationEvent__c": "Save",
+      "SBQQ__EvaluationOrder__c": 60,
+      "SBQQ__ConditionsMet__c": "All",
+      "SBQQ__ErrorMessage__c": "Cellular Activation doesn’t match your cellular Watches. For a bundle, click its wrench icon and set Connectivity there, not on the Watch line. For a standalone Watch, set the Cellular Activation quantity to match your GPS + Cellular Watches."
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductRule__c"
+      },
+      "AGTM_External_Id__c": "PDR-MISSING-IPHONE-OPTIONS",
+      "Name": "AGTM Missing iPhone Options",
+      "SBQQ__Active__c": true,
+      "SBQQ__Type__c": "Validation",
+      "SBQQ__Scope__c": "Quote",
+      "SBQQ__EvaluationEvent__c": "Save",
+      "SBQQ__EvaluationOrder__c": 70,
+      "SBQQ__ConditionsMet__c": "All",
+      "SBQQ__ErrorMessage__c": "An iPhone is missing Storage, which sets its price. Pick it in the line’s drawer, or with the wrench icon for a bundle. The Missing Options column shows which line."
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductRule__c"
+      },
+      "AGTM_External_Id__c": "PDR-MISSING-WATCH-OPTIONS",
+      "Name": "AGTM Missing Watch Options",
+      "SBQQ__Active__c": true,
+      "SBQQ__Type__c": "Validation",
+      "SBQQ__Scope__c": "Quote",
+      "SBQQ__EvaluationEvent__c": "Save",
+      "SBQQ__EvaluationOrder__c": 80,
+      "SBQQ__ConditionsMet__c": "All",
+      "SBQQ__ErrorMessage__c": "An Apple Watch needs Case Size, Material and Connectivity to set its price. Pick them in the line’s drawer, or with the wrench icon for a bundle. The Missing Options column shows what’s blank."
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductRule__c"
+      },
+      "AGTM_External_Id__c": "PDR-MISSING-MACBOOK-OPTIONS",
+      "Name": "AGTM Missing MacBook Options",
+      "SBQQ__Active__c": true,
+      "SBQQ__Type__c": "Validation",
+      "SBQQ__Scope__c": "Quote",
+      "SBQQ__EvaluationEvent__c": "Save",
+      "SBQQ__EvaluationOrder__c": 90,
+      "SBQQ__ConditionsMet__c": "All",
+      "SBQQ__ErrorMessage__c": "A MacBook needs Chip, Memory and Storage to set its price. Pick them in the line’s drawer. The Missing Options column shows what’s blank."
+    }
+  ]
+}

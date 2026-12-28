@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SBQQ__TestedField__c</fullName>
+    <deprecated>false</deprecated>
+    <description
+  >Field on the Quote object that should be used in testing this condition.</description>
+    <inlineHelpText
+  >Field on the Quote object that should be used in testing this condition.</inlineHelpText>
+    <label>Tested Field</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>SBQQ__TestedObject__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Group Line Items</fullName>
+                <default>false</default>
+                <label>Group Line Items</label>
+            </value>
+            <value>
+                <fullName>Unit Price</fullName>
+                <default>false</default>
+                <label>Unit Price</label>
+            </value>
+            <value>
+                <fullName>SBQQ__ProductCode__c</fullName>
+                <default>false</default>
+                <label>SBQQ__ProductCode__c</label>
+            </value>
+            <value>
+                <fullName>SBQQ__Quantity__c</fullName>
+                <default>false</default>
+                <label>SBQQ__Quantity__c</label>
+            </value>
+            <value>
+                <fullName>SBQQ__Partner__c</fullName>
+                <default>false</default>
+                <label>SBQQ__Partner__c</label>
+            </value>
+            <value>
+                <fullName>AccountIndustry__c</fullName>
+                <default>false</default>
+                <label>AccountIndustry__c</label>
+            </value>
+            <value>
+                <fullName>OpportunityType__c</fullName>
+                <default>false</default>
+                <label>OpportunityType__c</label>
+            </value>
+            <value>
+                <fullName>AGTM_Connectivity__c</fullName>
+                <default>false</default>
+                <label>AGTM_Connectivity__c</label>
+            </value>
+            <value>
+                <fullName>AGTM_Material__c</fullName>
+                <default>false</default>
+                <label>AGTM_Material__c</label>
+            </value>
+            <value>
+                <fullName>AGTM_Bundle_Code__c</fullName>
+                <default>false</default>
+                <label>AGTM_Bundle_Code__c</label>
+            </value>
+            <value>
+                <fullName>AGTM_Missing_Options__c</fullName>
+                <default>false</default>
+                <label>AGTM_Missing_Options__c</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Quote</controllingFieldValue>
+            <valueName>Group Line Items</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quote</controllingFieldValue>
+            <valueName>SBQQ__Partner__c</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quote</controllingFieldValue>
+            <valueName>AccountIndustry__c</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quote</controllingFieldValue>
+            <valueName>OpportunityType__c</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quote Line</controllingFieldValue>
+            <controllingFieldValue>Product Option</controllingFieldValue>
+            <valueName>SBQQ__ProductCode__c</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quote Line</controllingFieldValue>
+            <controllingFieldValue
+      >Configuration Attributes</controllingFieldValue>
+            <valueName>AGTM_Connectivity__c</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quote Line</controllingFieldValue>
+            <valueName>AGTM_Material__c</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quote Line</controllingFieldValue>
+            <valueName>AGTM_Bundle_Code__c</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product Option</controllingFieldValue>
+            <controllingFieldValue
+      >Configuration Attributes</controllingFieldValue>
+            <valueName>Unit Price</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product Option</controllingFieldValue>
+            <valueName>SBQQ__Quantity__c</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quote Line</controllingFieldValue>
+            <valueName>AGTM_Missing_Options__c</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

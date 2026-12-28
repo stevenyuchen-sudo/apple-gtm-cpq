@@ -39,6 +39,19 @@
       "SBQQ__Number__c": 30,
       "SBQQ__MinOptionCount__c": 1,
       "SBQQ__MaxOptionCount__c": 1
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductFeature__c"
+      },
+      "AGTM_External_Id__c": "BND-STD-FEAT-ACTIVATION",
+      "SBQQ__ConfiguredSKU__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "Name": "Activation",
+      "SBQQ__Number__c": 40,
+      "SBQQ__MinOptionCount__c": 0,
+      "SBQQ__MaxOptionCount__c": 1
     }
   ]
 }

@@ -23,7 +23,8 @@
       "SBQQ__Selected__c": true,
       "SBQQ__Bundled__c": false,
       "AGTM_Material__c": null,
-      "AGTM_Connectivity__c": null
+      "AGTM_Connectivity__c": null,
+      "AGTM_Bundle_Code__c": null
     },
     {
       "attributes": {
@@ -47,7 +48,8 @@
       "SBQQ__Selected__c": true,
       "SBQQ__Bundled__c": false,
       "AGTM_Material__c": "Aluminum",
-      "AGTM_Connectivity__c": null
+      "AGTM_Connectivity__c": null,
+      "AGTM_Bundle_Code__c": "BND-STD"
     },
     {
       "attributes": {
@@ -71,7 +73,33 @@
       "SBQQ__Selected__c": true,
       "SBQQ__Bundled__c": false,
       "AGTM_Material__c": null,
-      "AGTM_Connectivity__c": null
+      "AGTM_Connectivity__c": null,
+      "AGTM_Bundle_Code__c": null
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductOption__c"
+      },
+      "AGTM_External_Id__c": "BND-STD-OPT-SVC-CELL-ACT",
+      "SBQQ__ConfiguredSKU__r": {
+        "AGTM_External_Id__c": "BND-STD"
+      },
+      "SBQQ__Feature__r": {
+        "AGTM_External_Id__c": "BND-STD-FEAT-ACTIVATION"
+      },
+      "SBQQ__OptionalSKU__r": {
+        "AGTM_External_Id__c": "SVC-CELL-ACT"
+      },
+      "SBQQ__Number__c": 40,
+      "SBQQ__Type__c": "Component",
+      "SBQQ__Quantity__c": 1,
+      "SBQQ__QuantityEditable__c": false,
+      "SBQQ__Required__c": false,
+      "SBQQ__Selected__c": false,
+      "SBQQ__Bundled__c": false,
+      "AGTM_Material__c": null,
+      "AGTM_Connectivity__c": null,
+      "AGTM_Bundle_Code__c": null
     }
   ]
 }

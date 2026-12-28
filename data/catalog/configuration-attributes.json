@@ -19,7 +19,8 @@
       "SBQQ__Required__c": true,
       "SBQQ__Position__c": "Top",
       "SBQQ__ColumnOrder__c": "1",
-      "SBQQ__DisplayOrder__c": 10
+      "SBQQ__DisplayOrder__c": 10,
+      "SBQQ__AppliedImmediately__c": false
     },
     {
       "attributes": {
@@ -39,7 +40,8 @@
       "SBQQ__Required__c": true,
       "SBQQ__Position__c": "Top",
       "SBQQ__ColumnOrder__c": "2",
-      "SBQQ__DisplayOrder__c": 20
+      "SBQQ__DisplayOrder__c": 20,
+      "SBQQ__AppliedImmediately__c": false
     },
     {
       "attributes": {
@@ -59,7 +61,8 @@
       "SBQQ__Required__c": true,
       "SBQQ__Position__c": "Top",
       "SBQQ__ColumnOrder__c": "1",
-      "SBQQ__DisplayOrder__c": 10
+      "SBQQ__DisplayOrder__c": 10,
+      "SBQQ__AppliedImmediately__c": false
     },
     {
       "attributes": {
@@ -79,7 +82,8 @@
       "SBQQ__Required__c": true,
       "SBQQ__Position__c": "Top",
       "SBQQ__ColumnOrder__c": "2",
-      "SBQQ__DisplayOrder__c": 20
+      "SBQQ__DisplayOrder__c": 20,
+      "SBQQ__AppliedImmediately__c": true
     },
     {
       "attributes": {
@@ -99,7 +103,8 @@
       "SBQQ__Required__c": true,
       "SBQQ__Position__c": "Top",
       "SBQQ__ColumnOrder__c": "3",
-      "SBQQ__DisplayOrder__c": 30
+      "SBQQ__DisplayOrder__c": 30,
+      "SBQQ__AppliedImmediately__c": false
     }
   ]
 }
