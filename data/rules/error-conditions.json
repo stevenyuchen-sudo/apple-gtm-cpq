@@ -1,0 +1,227 @@
+{
+  "allOrNone": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-ADD-CELL-ACT-COND-CONNECTIVITY",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-ADD-CELL-ACT"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__TestedObject__c": "Configuration Attributes",
+      "SBQQ__TestedField__c": "AGTM_Connectivity__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__FilterValue__c": "GPS + Cellular"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-REMOVE-CELL-ACT-COND-CONNECTIVITY",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-REMOVE-CELL-ACT"
+      },
+      "SBQQ__Index__c": 20,
+      "SBQQ__TestedObject__c": "Configuration Attributes",
+      "SBQQ__TestedField__c": "AGTM_Connectivity__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__FilterValue__c": "GPS"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-STD-BUNDLE-MIN-QTY-COND-ABOVE-0",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-STD-BUNDLE-MIN-QTY"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__TestedObject__c": null,
+      "SBQQ__TestedField__c": null,
+      "SBQQ__TestedVariable__r": {
+        "AGTM_External_Id__c": "SV-STD-BUNDLE-QTY"
+      },
+      "SBQQ__Operator__c": "greater than",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__FilterValue__c": "0"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-STD-BUNDLE-MIN-QTY-COND-BELOW-25",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-STD-BUNDLE-MIN-QTY"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__TestedObject__c": null,
+      "SBQQ__TestedField__c": null,
+      "SBQQ__TestedVariable__r": {
+        "AGTM_External_Id__c": "SV-STD-BUNDLE-QTY"
+      },
+      "SBQQ__Operator__c": "less than",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__FilterValue__c": "25"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-STD-BUNDLE-WATCH-MATERIAL-COND-PRODUCT",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-STD-BUNDLE-WATCH-MATERIAL"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "SBQQ__ProductCode__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__FilterValue__c": "AW12"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-STD-BUNDLE-WATCH-MATERIAL-COND-BUNDLE",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-STD-BUNDLE-WATCH-MATERIAL"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Bundle_Code__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__FilterValue__c": "BND-STD"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-STD-BUNDLE-WATCH-MATERIAL-COND-MATERIAL",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-STD-BUNDLE-WATCH-MATERIAL"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Material__c",
+      "SBQQ__Operator__c": "not equals",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__FilterValue__c": "Aluminum"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-GPS-WATCH-MATERIAL-COND-PRODUCT",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-GPS-WATCH-MATERIAL"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "SBQQ__ProductCode__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__FilterValue__c": "AW12"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-GPS-WATCH-MATERIAL-COND-CONNECTIVITY",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-GPS-WATCH-MATERIAL"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Connectivity__c",
+      "SBQQ__Operator__c": "equals",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__FilterValue__c": "GPS"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-GPS-WATCH-MATERIAL-COND-MATERIAL",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-GPS-WATCH-MATERIAL"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Material__c",
+      "SBQQ__Operator__c": "not equals",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__FilterValue__c": "Aluminum"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-CELL-ACT-MATCH-COND-QUANTITY",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-CELL-ACT-MATCH"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__TestedObject__c": null,
+      "SBQQ__TestedField__c": null,
+      "SBQQ__TestedVariable__r": {
+        "AGTM_External_Id__c": "SV-CELL-ACT-QTY"
+      },
+      "SBQQ__Operator__c": "not equals",
+      "SBQQ__FilterType__c": "Variable",
+      "SBQQ__FilterValue__c": null,
+      "SBQQ__FilterVariable__r": {
+        "AGTM_External_Id__c": "SV-CELL-WATCH-QTY"
+      }
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-MISSING-IPHONE-OPTIONS-COND-MISSING",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-MISSING-IPHONE-OPTIONS"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Missing_Options__c",
+      "SBQQ__Operator__c": "starts with",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__FilterValue__c": "iPhone:"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-MISSING-WATCH-OPTIONS-COND-MISSING",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-MISSING-WATCH-OPTIONS"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Missing_Options__c",
+      "SBQQ__Operator__c": "starts with",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__FilterValue__c": "Apple Watch:"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ErrorCondition__c"
+      },
+      "AGTM_External_Id__c": "PDR-MISSING-MACBOOK-OPTIONS-COND-MISSING",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-MISSING-MACBOOK-OPTIONS"
+      },
+      "SBQQ__Index__c": null,
+      "SBQQ__TestedObject__c": "Quote Line",
+      "SBQQ__TestedField__c": "AGTM_Missing_Options__c",
+      "SBQQ__Operator__c": "starts with",
+      "SBQQ__FilterType__c": "Value",
+      "SBQQ__FilterValue__c": "MacBook:"
+    }
+  ]
+}

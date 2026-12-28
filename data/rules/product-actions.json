@@ -1,0 +1,31 @@
+{
+  "allOrNone": true,
+  "records": [
+    {
+      "attributes": {
+        "type": "SBQQ__ProductAction__c"
+      },
+      "AGTM_External_Id__c": "PDR-ADD-CELL-ACT-ACT-CELL-ACT",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-ADD-CELL-ACT"
+      },
+      "SBQQ__Product__r": {
+        "AGTM_External_Id__c": "SVC-CELL-ACT"
+      },
+      "SBQQ__Type__c": "Enable & Add"
+    },
+    {
+      "attributes": {
+        "type": "SBQQ__ProductAction__c"
+      },
+      "AGTM_External_Id__c": "PDR-REMOVE-CELL-ACT-ACT-CELL-ACT",
+      "SBQQ__Rule__r": {
+        "AGTM_External_Id__c": "PDR-REMOVE-CELL-ACT"
+      },
+      "SBQQ__Product__r": {
+        "AGTM_External_Id__c": "SVC-CELL-ACT"
+      },
+      "SBQQ__Type__c": "Disable & Remove"
+    }
+  ]
+}

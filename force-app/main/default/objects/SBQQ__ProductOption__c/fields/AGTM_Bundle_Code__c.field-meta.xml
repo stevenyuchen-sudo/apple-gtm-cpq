@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AGTM_Bundle_Code__c</fullName>
+    <description
+  >Product code of the bundle this option belongs to (for example BND-STD). CPQ copies it to the quote line's field of the same API name so product rules can tell which bundle a line came from.</description>
+    <externalId>false</externalId>
+    <label>Bundle Code</label>
+    <length>80</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

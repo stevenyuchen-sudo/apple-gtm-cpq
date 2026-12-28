@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AGTM_Missing_Options__c</fullName>
+    <description
+  >Lists the blank options that set the line's price, such as Apple Watch: Case Size. Material. Blank when nothing is missing. The three Missing Options product rules test it. iPhone Duo is skipped until it has pricing rows.</description>
+    <externalId>false</externalId>
+    <formula>IF(
+  AND(
+    SBQQ__ProductFamily__c = &quot;iPhone&quot;,
+    SBQQ__ProductCode__c &lt;&gt; &quot;IPHDUO&quot;,
+    ISPICKVAL(AGTM_Storage__c, &quot;&quot;)
+  ),
+  &quot;iPhone: Storage.&quot;,
+IF(
+  AND(
+    SBQQ__ProductFamily__c = &quot;Apple Watch&quot;,
+    OR(
+      ISPICKVAL(AGTM_Case_Size__c, &quot;&quot;),
+      ISPICKVAL(AGTM_Material__c, &quot;&quot;),
+      ISPICKVAL(AGTM_Connectivity__c, &quot;&quot;)
+    )
+  ),
+  &quot;Apple Watch:&quot;
+    &amp; IF(ISPICKVAL(AGTM_Case_Size__c, &quot;&quot;), &quot; Case Size.&quot;, &quot;&quot;)
+    &amp; IF(ISPICKVAL(AGTM_Material__c, &quot;&quot;), &quot; Material.&quot;, &quot;&quot;)
+    &amp; IF(ISPICKVAL(AGTM_Connectivity__c, &quot;&quot;), &quot; Connectivity.&quot;, &quot;&quot;),
+IF(
+  AND(
+    SBQQ__ProductFamily__c = &quot;Mac&quot;,
+    OR(
+      ISPICKVAL(AGTM_Chip__c, &quot;&quot;),
+      ISPICKVAL(AGTM_Memory__c, &quot;&quot;),
+      ISPICKVAL(AGTM_Storage__c, &quot;&quot;)
+    )
+  ),
+  &quot;MacBook:&quot;
+    &amp; IF(ISPICKVAL(AGTM_Chip__c, &quot;&quot;), &quot; Chip.&quot;, &quot;&quot;)
+    &amp; IF(ISPICKVAL(AGTM_Memory__c, &quot;&quot;), &quot; Memory.&quot;, &quot;&quot;)
+    &amp; IF(ISPICKVAL(AGTM_Storage__c, &quot;&quot;), &quot; Storage.&quot;, &quot;&quot;),
+  &quot;&quot;
+)))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Missing Options</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>
